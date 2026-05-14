@@ -1,0 +1,25 @@
+# Build outputs
+*.o
+*.mod
+*.a
+*.exe
+*_genmod.f90
+
+# Profiling data
+perf.data
+perf.data.*
+*.perf
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Non-Scooter large/irrelevant tests
+tests/Bellhop3DTests/
